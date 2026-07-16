@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahmeer · DevOps & Cloud Engineer</title>
+  <!-- Font Awesome 5 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f4f7fc;
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 2rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+      padding: 2.5rem 2.8rem;
+      transition: all 0.2s;
+    }
+
+    /* header / hero */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #e9edf4;
+      padding-bottom: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-left h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0b2b4a;
+    }
+
+    .hero-left h1 i {
+      color: #2a7de1;
+      font-size: 2.2rem;
+      margin-right: 0.3rem;
+    }
+
+    .hero-left .tagline {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #2c5282;
+      background: #e6f0fa;
+      display: inline-block;
+      padding: 0.25rem 1.2rem;
+      border-radius: 40px;
+      margin-top: 0.3rem;
+    }
+
+    .hero-right {
+      display: flex;
+      gap: 1.8rem;
+      flex-wrap: wrap;
+      background: #f8fafc;
+      padding: 0.8rem 1.8rem;
+      border-radius: 60px;
+      border: 1px solid #dce3ed;
+    }
+
+    .hero-right a {
+      color: #1e3a6b;
+      font-size: 1.1rem;
+      text-decoration: none;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: 0.2s;
+    }
+
+    .hero-right a:hover {
+      color: #0b2b4a;
+      transform: scale(1.02);
+    }
+
+    .hero-right i {
+      font-size: 1.4rem;
+      color: #2a7de1;
+    }
+
+    /* summary / about */
+    .summary {
+      background: #f0f6ff;
+      padding: 1.5rem 2rem;
+      border-radius: 28px;
+      margin-bottom: 2.5rem;
+      border-left: 6px solid #2a7de1;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 8px rgba(0, 30, 60, 0.04);
+    }
+
+    .summary i {
+      color: #1a5bbf;
+      margin-right: 0.6rem;
+    }
+
+    /* grid layout */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 2.2rem;
+      margin-top: 0.8rem;
+    }
+
+    /* cards */
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 1.6rem 1.8rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+      border: 1px solid #eef3f9;
+      margin-bottom: 2rem;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      border-color: #cbdae9;
+      box-shadow: 0 8px 18px -8px rgba(0, 40, 80, 0.08);
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #0b2b4a;
+      letter-spacing: -0.01em;
+      border-bottom: 2px solid #e6edf6;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.3rem;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .card-title i {
+      color: #2a7de1;
+      font-size: 1.3rem;
+      width: 1.8rem;
+    }
+
+    .expertise-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.7rem;
+    }
+
+    .expertise-tags span {
+      background: #eef4fa;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #1a3a5e;
+      letter-spacing: 0.02em;
+      border: 1px solid #d7e2ef;
+    }
+
+    .exp-item {
+      margin-bottom: 1.5rem;
+    }
+
+    .exp-item strong {
+      display: block;
+      font-size: 1.05rem;
+      color: #0b2b4a;
+    }
+
+    .exp-item .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem 1.5rem;
+      font-size: 0.85rem;
+      color: #3d5a78;
+      margin: 0.1rem 0 0.4rem 0;
+    }
+
+    .exp-item .meta i {
+      margin-right: 0.3rem;
+      color: #2a7de1;
+      width: 1rem;
+    }
+
+    .exp-item ul {
+      list-style: none;
+      margin-top: 0.4rem;
+    }
+
+    .exp-item ul li {
+      padding-left: 1.4rem;
+      position: relative;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    .exp-item ul li::before {
+      content: "▹";
+      color: #2a7de1;
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+    }
+
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem 1.2rem;
+      margin: 0.4rem 0 0.6rem 0;
+    }
+
+    .badge-list span {
+      background: #e6f0fa;
+      padding: 0.15rem 1.1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #124072;
+    }
+
+    .project-item {
+      margin-bottom: 1.5rem;
+      border-left: 3px solid #b6ceea;
+      padding-left: 1rem;
+    }
+
+    .project-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #0b2b4a;
+    }
+
+    .project-item p {
+      font-size: 0.95rem;
+      color: #2d4059;
+    }
+
+    .cert-badge {
+      background: #f0f6ff;
+      display: inline-block;
+      padding: 0.25rem 1.2rem;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin: 0.2rem 0.3rem 0.2rem 0;
+      border: 1px solid #d2e0f0;
+    }
+
+    .edu-item {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      border-bottom: 1px dashed #dee8f2;
+      padding-bottom: 0.8rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .edu-item:last-child {
+      border-bottom: 0;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .edu-item .year {
+      color: #2a5f8a;
+      font-weight: 500;
+    }
+
+    .footer-note {
+      margin-top: 2.2rem;
+      text-align: center;
+      color: #3d5a78;
+      border-top: 1px solid #e2eaf3;
+      padding-top: 1.5rem;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.8rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-note i {
+      color: #2a7de1;
+      margin-right: 0.3rem;
+    }
+
+    @media (max-width: 850px) {
+      .container {
+        padding: 1.5rem;
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+      }
+      .hero {
+        flex-direction: column;
+        align-items: start;
+        gap: 1.2rem;
+      }
+      .hero-right {
+        width: 100%;
+        justify-content: flex-start;
+        border-radius: 40px;
+        padding: 0.8rem 1.5rem;
+      }
+      .hero-left h1 {
+        font-size: 2.2rem;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .hero-right {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+        background: transparent;
+        border: none;
+        padding: 0;
+      }
+      .hero-right a {
+        background: #f0f6ff;
+        padding: 0.3rem 1rem;
+        border-radius: 60px;
+        border: 1px solid #d7e2ef;
+      }
+    }
+
+    /* small tweaks */
+    .inline-icon {
+      margin-right: 0.4rem;
+      color: #2a7de1;
+    }
+    .text-muted {
+      color: #476481;
+    }
+    .mt-1 {
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-left">
+        <h1><i class="fas fa-cloud"></i> Shahmeer</h1>
+        <div class="tagline">
+          <i class="fas fa-code" style="margin-right: 6px;"></i> DevOps · Cloud Architect
+        </div>
+        <div style="margin-top: 0.4rem; font-size: 0.95rem; color: #1e3d60;">
+          <i class="fas fa-map-pin" style="color:#2a7de1;"></i> Multan, Punjab · AWS Advanced Tier
+        </div>
+      </div>
+      <div class="hero-right">
+        <a href="mailto:malikshahmmer@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+        <a href="https://www.linkedin.com/in/muhammadshahmeer-03ba22373" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/Shahmeer-create" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="summary">
+      <i class="fas fa-quote-left" style="opacity: 0.7;"></i> 
+      <strong>DevOps & Cloud Engineer</strong> with 2+ years of experience designing scalable AWS infrastructure, CI/CD automation, Kubernetes, and Infrastructure as Code. 
+      AWS Certified Solutions Architect — focused on reliability, security, and cost-optimization for production workloads.
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="grid-2">
+      <!-- LEFT COLUMN -->
+      <div>
+        <!-- AREA OF EXPERTISE -->
+        <div class="card">
+          <div class="card-title"><i class="fas fa-cog"></i> Areas of Expertise</div>
+          <div class="expertise-tags">
+            <span>AWS (EKS, EC2, S3, RDS, IAM, VPC, Lambda)</span>
+            <span>Terraform · CloudFormation</span>
+            <span>Kubernetes · Docker · Helm</span>
+            <span>CI/CD (GitLab, GitHub Actions, Jenkins)</span>
+            <span>Argo CD · GitOps</span>
+            <span>Monitoring (Prometheus, Grafana, ELK, Loki)</span>
+            <span>DevSecOps · IAM · Secrets Mgmt</span>
+            <span>High Availability · DR · Cost Optimization</span>
+            <span>MySQL · MariaDB · PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div class="card">
+          <div class="card-title"><i class="fas fa-briefcase"></i> Experience</div>
+          <div class="exp-item">
+            <strong>DevOps Engineer · Cloud Infrastructure</strong>
+            <div class="meta">
+              <span><i class="fas fa-calendar-alt"></i> 2024 – Present</span>
+              <span><i class="fas fa-building"></i> Gocloud Pvt Ltd (AWS Advanced Tier Partner)</span>
+              <span><i class="fas fa-map-marker-alt"></i> Multan, Pakistan</span>
+            </div>
+            <ul>
+              <li>Designed & managed highly available AWS infrastructure for production systems.</li>
+              <li>Built CI/CD pipelines with GitLab CI, GitHub Actions, and Jenkins.</li>
+              <li>Automated provisioning using Terraform modular, multi-environment architecture.</li>
+              <li>Scalable Kubernetes platform on AWS EKS (Docker, Helm, Terraform).</li>
+              <li>Autoscaling, rolling deployments, self-healing systems for high reliability.</li>
+              <li>DevSecOps: IAM hardening, secure secrets management.</li>
+              <li>Monitoring with Prometheus, Grafana, ELK, Loki.</li>
+              <li>Collaborated with dev teams to troubleshoot & improve release cycles.</li>
+              <li>Achieved ~99.9% uptime through proactive automation.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- KEY ACHIEVEMENTS (inline with expertise) -->
+        <div class="card">
+          <div class="card-title"><i class="fas fa-trophy"></i> Key Achievements</div>
+          <ul style="list-style: none; padding-left: 0;">
+            <li style="padding-left: 1.4rem; position: relative; margin-bottom: 0.7rem;"><span style="position: absolute; left:0; color:#2a7de1;">▹</span> Reduced deployment time by <strong>~45%</strong> via CI/CD optimization.</li>
+            <li style="padding-left: 1.4rem; position: relative; margin-bottom: 0.7rem;"><span style="position: absolute; left:0; color:#2a7de1;">▹</span> Improved uptime from ~98% to <strong>~99.9%</strong> with monitoring & autoscaling.</li>
+            <li style="padding-left: 1.4rem; position: relative; margin-bottom: 0.7rem;"><span style="position: absolute; left:0; color:#2a7de1;">▹</span> Reduced cloud costs by <strong>20–30%</strong> via efficient AWS architecture.</li>
+            <li style="padding-left: 1.4rem; position: relative; margin-bottom: 0.7rem;"><span style="position: absolute; left:0; color:#2a7de1;">▹</span> Decreased manual effort ~60% & improved incident response ~30%.</li>
+            <li style="padding-left: 1.4rem; position: relative; margin-bottom: 0.7rem;"><span style="position: absolute; left:0; color:#2a7de1;">▹</span> Managed multi-client AWS environments across industries.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div>
+        <!-- PROJECTS -->
+        <div class="card">
+          <div class="card-title"><i class="fas fa-rocket"></i> Key Projects</div>
+          <div class="project-item">
+            <h4>Kubernetes Platform on AWS EKS</h4>
+            <p>Built scalable platform using Docker, Terraform; GitOps with Argo CD improved deployment speed ~40% &amp; reliability.</p>
+          </div>
+          <div class="project-item">
+            <h4>Multi-stage CI/CD Pipelines</h4>
+            <p>GitLab CI/CD + Jenkins with IAM-based access &amp; secrets management, secure and efficient delivery.</p>
+          </div>
+          <div class="project-item">
+            <h4>Serverless Data Pipeline</h4>
+            <p>S3, Lambda, EventBridge automating 80–120 daily jobs, reducing manual effort ~70%.</p>
+          </div>
+          <div class="project-item">
+            <h4>Reusable Terraform Modules</h4>
+            <p>Multi-environment provisioning, reduced provisioning time ~60% and improved consistency.</p>
+          </div>
+          <div style="margin-top: 0.5rem; background: #eef5fb; padding: 0.5rem 1rem; border-radius: 20px;">
+            <i class="fas fa-check-circle" style="color:#1f6bc0;"></i> 
+            <span style="font-weight:500;">~99.9% uptime</span> · 
+            <span style="font-weight:500;">~45% faster deployments</span> · 
+            <span style="font-weight:500;">20–30% cost savings</span>
+          </div>
+        </div>
+
+        <!-- EDUCATION + CERT -->
+        <div class="card">
+          <div class="card-title"><i class="fas fa-graduation-cap"></i> Education</div>
+          <div class="edu-item">
+            <span><strong>BS Information Technology</strong> · CGPA 3.41</span>
+            <span class="year">Oct 2022 – May 2026</span>
+          </div>
+          <div style="font-size: 0.95rem; color: #1b3e62; margin-bottom: 0.8rem;">
+            <i class="fas fa-university" style="color:#2a7de1;"></i> MNS University of Agriculture, Multan
+          </div>
+          <div style="background: #f2f8ff; border-radius: 18px; padding: 0.8rem 1.2rem;">
+            <i class="fas fa-robot" style="color:#1a5bbf;"></i> <strong>Final Year Project:</strong> “DineOps AI” — restaurant operations &amp; decision system using Oracle APEX, MySQL, HTML, CSS, JS. AI-based sales prediction, dashboards, automated workflows.
+          </div>
+        </div>
+
+        <!-- CERTIFICATIONS -->
+        <div class="card">
+          <div class="card-title"><i class="fas fa-certificate"></i> AWS Certifications</div>
+          <div>
+            <span class="cert-badge"><i class="fas fa-check-circle" style="color:#1f6bc0;"></i> Solutions Architect – Associate</span>
+            <span class="cert-badge"><i class="fas fa-check-circle" style="color:#1f6bc0;"></i> Cloud Practitioner</span>
+          </div>
+          <div style="margin-top: 0.7rem; font-size: 0.9rem; color: #1f4a73;">
+            <i class="fas fa-aws" style="color:#2a7de1;"></i> AWS Advanced Tier Partner experience
+          </div>
+        </div>
+
+        <!-- quick contact / github -->
+        <div style="background: #e4edf8; border-radius: 40px; padding: 0.7rem 1.8rem; display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center;">
+          <span><i class="fas fa-code-branch" style="color:#1f5b9e;"></i> github.com/Shahmeer-create</span>
+          <span><i class="fas fa-envelope" style="color:#1f5b9e;"></i> malikshahmmer@gmail.com</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer-note">
+      <span><i class="fas fa-cloud"></i> DevOps & Cloud · AWS · Kubernetes · Terraform</span>
+      <span><i class="fas fa-shield-alt"></i> DevSecOps · High Availability</span>
+      <span><i class="fas fa-arrow-right"></i> Open to opportunities</span>
+    </div>
+  </div>
+</body>
+</html>
